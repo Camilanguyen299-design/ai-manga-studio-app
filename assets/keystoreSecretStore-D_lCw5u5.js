@@ -1,0 +1,1 @@
+import{SecureStorage as r}from"./nativePlugins-B_WtJL7I.js";import"./index-lOEyUsS2.js";class c{async isSecure(){return!0}async get(e){return(await r.get({key:e})).value}async set(e,t){await r.set({key:e,value:t})}async remove(e){await r.remove({key:e})}}export{c as KeystoreSecretStore};
